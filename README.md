@@ -1,4 +1,8 @@
-# Insurance Cost EDA + Regression Lab
+<div align="center">
+
+![Insurance Cost Lab — animated project overview](./docs/assets/readme/insurance-cost-eda-ml-hero.svg)
+
+</div>
 
 [![Jupyter](https://img.shields.io/badge/notebook-Jupyter-f37626?logo=jupyter&logoColor=white)](./Untitled.ipynb)
 [![pandas](https://img.shields.io/badge/analysis-pandas-150458?logo=pandas&logoColor=white)](./requirements.txt)
